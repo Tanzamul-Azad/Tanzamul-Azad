@@ -1,94 +1,114 @@
-<div align="center">
+<a href="https://tanzamul.dev">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Tanzamul Azad. Full-stack developer, AI and security researcher. Open to full-time roles from February 2027.">
+</picture>
+</a>
 
-# Hi, I'm Tanzamul Azad
+<p align="center">
+  <a href="https://tanzamul.dev"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://tanzamul.dev/Md.%20Tanzamul%20Azad%20-%20CV.pdf"><b>Resume</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/tanzamul-azad-tonmoy/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0002-1529-6580"><b>ORCID</b></a> &nbsp;·&nbsp;
+  <a href="https://www.researchgate.net/profile/Mdtanzamul-Azad"><b>ResearchGate</b></a> &nbsp;·&nbsp;
+  <a href="mailto:i.m.tanjamul@gmail.com"><b>Email</b></a>
+</p>
 
-### Generative AI Researcher · Full-Stack Developer
+I'm a final-year Computer Science student at United International University in Dhaka. Most of what I build starts with something that annoyed me: a sold-out film, a room with a hidden advance, AI tools that don't talk to each other.
 
-CSE undergraduate at UIU, Dhaka. I build AI-driven products and research explainable, secure ML.
+## Selected work
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-tanzamul.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tanzamul.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanzamul-azad-tonmoy)
-[![Email](https://img.shields.io/badge/Email-i.m.tanjamul%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:i.m.tanjamul@gmail.com)
+<table>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://getorchestrator.tech/"><img src="assets/projects/orchestrator.webp" width="100%" alt="Orchestrator cover"></a>
+<h3>Orchestrator</h3>
+<p>One Windows app that plans, delegates and reviews work across Claude Code, Codex and Antigravity. You keep your own accounts and check every change before it stays. I lead the Windows edition.</p>
+<p><a href="https://getorchestrator.tech/">Website</a> · <a href="https://github.com/Tanzamul-Azad/OrchestratorCLI">Code</a> · <a href="https://tanzamul.dev/projects/orchestrator-cli">Case study</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Tanzamul-Azad/RentHome"><img src="assets/projects/renthome.webp" width="100%" alt="RentHome cover"></a>
+<h3>RentHome</h3>
+<p>Verified, vacant seats, rooms and mess in Dhaka, with the full monthly cost up front. Public pages are built; the backend is next.</p>
+<p><a href="https://github.com/Tanzamul-Azad/RentHome">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://showbell.pages.dev/"><img src="assets/projects/showbell.webp" width="100%" alt="ShowBell cover"></a>
+<h3>ShowBell</h3>
+<p>I kept missing opening-day seats at Star Cineplex, so I built an alert that watches the schedule even when my PC is off.</p>
+<p><a href="https://showbell.pages.dev/">Open app</a> · <a href="https://github.com/Tanzamul-Azad/ShowBell">Code</a> · <a href="https://tanzamul.dev/projects/showbell">Case study</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dawatcard.netlify.app/"><img src="assets/projects/dawat.webp" width="100%" alt="Dawat cover"></a>
+<h3>Dawat</h3>
+<p>Bangla-first wedding invitations. Each household gets a personal link, and the couple tracks replies event by event.</p>
+<p><a href="https://dawatcard.netlify.app/">Open app</a> · <a href="https://github.com/Tanzamul-Azad/Dawat">Code</a> · <a href="https://tanzamul.dev/projects/dawat">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://polarwindow.vercel.app"><img src="assets/projects/polarwindow.webp" width="100%" alt="PolarWindow cover"></a>
+<h3>PolarWindow</h3>
+<p>A lunar mission browser for south-pole landing sites, sunlight and Earth contact. Team project for NASA Space Apps 2026.</p>
+<p><a href="https://polarwindow.vercel.app">Open app</a> · <a href="https://github.com/MdAhbab/PolarWindow">Code</a> · <a href="https://tanzamul.dev/projects/polarwindow">Case study</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://radflow-edge.vercel.app/"><img src="assets/projects/radflow.webp" width="100%" alt="RadFlow cover"></a>
+<h3>RadFlow</h3>
+<p>Offline-first chest X-ray triage for district hospitals. Team prototype, selected for the Harvard HSIL Hackathon Dhaka hub.</p>
+<p><a href="https://radflow-edge.vercel.app/">Demo</a> · <a href="https://github.com/Tanzamul-Azad/RadFlow">Code</a> · <a href="https://tanzamul.dev/projects/radflow">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://complete-legal-aid-beta.vercel.app/"><img src="assets/projects/legal-aid.webp" width="100%" alt="Complete Legal Aid cover"></a>
+<h3>Complete Legal Aid</h3>
+<p>A Bangla and English platform that connects people in Bangladesh with lawyers, with case tracking and AI legal guidance.</p>
+<p><a href="https://complete-legal-aid-beta.vercel.app/">Demo</a> · <a href="https://tanzamul.dev/projects/complete-legal-aid">Case study</a></p>
+</td>
+</tr>
+</table>
 
-</div>
+**Also here:** [UniShare](https://github.com/Tanzamul-Azad/UniShare), a real-time campus marketplace · [SkillEx](https://github.com/Tanzamul-Azad/SkillEx), skill swaps with semantic matching · [StillWater](https://github.com/Tanzamul-Azad/StillWater), a playable sound garden · [ConvoVerse](https://github.com/Tanzamul-Azad/ConvoVerse), conversation practice with LLM agents · [Care Companion](https://github.com/Tanzamul-Azad/Care-companion), a Raspberry Pi health rover. More [case studies](https://tanzamul.dev/projects) are on my site.
 
----
+## The past year
 
-## About
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/skyline-mobile.svg">
+  <img src="assets/skyline.svg" width="100%" alt="A night skyline drawn from my GitHub activity: 1,319 contributions in 12 months. Each building is one week, and each lit window is a day with activity.">
+</picture>
 
-- 🔭 **Now:** building [Dawat](https://github.com/Tanzamul-Azad/Dawat), a Bengali wedding invitation platform, and contributing research to PolarWindow for the NASA Space Apps Challenge
-- 🧪 **Research:** explainable intrusion detection (SHAP, XGBoost, autoencoders) and multi-agent LLM systems
-- 🏆 **Hackathons:** Harvard HSIL (national selection with RadFlow), IBM Bob 2.0, Infinity AI BuildFest, NASA Space Apps 2026
-- 💬 **Ask me about:** Python, TypeScript, ML pipelines, LLM agents, full-stack development
-- 📝 More on my [portfolio](https://tanzamul.dev), including case studies, blog posts and my CV
+<sub>Drawn from my GitHub activity on 25 December 2026. Each building is a week, taller when I did more. Each lit window is a day I was active.</sub>
 
----
+## Research
 
-## Featured projects
+I work on AI agent security, reliable reasoning in language models and machine learning for IoT. Papers are in progress, and I'll share them here once they are published.
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**RadFlow**](https://github.com/Tanzamul-Azad/RadFlow) · [demo](https://radflow-edge.vercel.app/) | Offline-first AI radiology triage for district hospitals, turning a chest X-ray into a guideline-grounded report | FastAPI, React, PyTorch |
-| [**Dawat**](https://github.com/Tanzamul-Azad/Dawat) · [demo](https://dawatcard.netlify.app/) | Bengali wedding invitation platform with personalized guest links and RSVP tracking | TypeScript |
-| [**UniShare**](https://github.com/Tanzamul-Azad/UniShare) · [demo](https://unishare-app.vercel.app/) | Real-time campus marketplace and community app with listings, groups and chat | React, Node.js, Socket.IO |
-| [**ConvoVerse**](https://github.com/Tanzamul-Azad/ConvoVerse) · [demo](https://tanzamul-azad.github.io/ConvoVerse/) | HCI research prototype where introverted learners rehearse conversations with LLM agents | React, LLM agents |
-| [**SkillEx**](https://github.com/Tanzamul-Azad/SkillEx) · [demo](https://skillex-virid.vercel.app/) | Peer skill-exchange platform with semantic matching and no money involved | React, Spring Boot, MySQL |
-| [**ML-paper**](https://github.com/Tanzamul-Azad/ML-paper) | SHAP-guided explainable intrusion detection for e-commerce with drift monitoring | Python, XGBoost |
-| [**Complete Legal Aid**](https://complete-legal-aid-beta.vercel.app/) | Legal aid platform for Bangladesh: lawyer search, AI guidance, evidence vault | TypeScript, AI |
-| [**Care Companion**](https://github.com/Tanzamul-Azad/Care-companion) | Healthcare rover on Raspberry Pi 4 with a Django + MySQL platform | Python, Django |
+## Tools I work with
 
-All case studies: **[tanzamul.dev/projects](https://tanzamul.dev/projects)**
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Languages: TypeScript, Python, Java, JavaScript, PHP. Frontend: React, Next.js, Tailwind, Vite, Electron. Backend: FastAPI, Django, Node.js, Spring Boot, Socket.IO. Data: PostgreSQL, MySQL, Redis, SQLite, Firebase. AI and ML: PyTorch, TensorFlow, scikit-learn, OpenCV, pandas. Tools: Docker, Git, Google Cloud, Raspberry Pi, Figma.">
+</picture>
 
----
+## Recognition
 
-## Tech stack
+| Year | Result |
+| --- | --- |
+| 2026 | NASA International Space Apps Challenge, locally selected with PolarWindow |
+| 2026 | Harvard HSIL Hackathon, selected for the Dhaka hub with RadFlow |
+| 2025 | **Champion**, UIU CSE Project Show, Summer 2025 |
+| 2025 | 3rd runner-up, UIU CSE Project Show, Fall 2025 |
+| 2024 | 4th runner-up, UIU CSE Project Show |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+## Writing
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+- [Neuro-symbolic AI: why the next real step isn't a bigger model](https://tanzamul.dev/blog/neuro-symbolic-ai-the-case-for-hybrid-minds)
+- [The reversal curse: your LLM knows "A is B" but not "B is A"](https://tanzamul.dev/blog/the-reversal-curse-llm-knowledge-is-one-directional)
+- [Building Complete Legal Aid for production](https://tanzamul.dev/blog/building-complete-legal-aid-production)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
----
-
-## GitHub stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Tanzamul-Azad&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanzamul-Azad&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top languages"/>
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tanzamul.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanzamul-azad-tonmoy)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-1529-6580)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mdtanzamul-Azad)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/tanjamul-azad)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tanzamulazad)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/tanjamul.tonmoy69)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/tats-territory)
-
-</div>
+I'm looking for a full-time software or AI role from February 2027. [Email me](mailto:i.m.tanjamul@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/tanzamul-azad-tonmoy/).
