@@ -1,9 +1,9 @@
-<a href="https://tanzamul.dev">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Tanzamul Azad. Full-stack developer, AI and security researcher. Open to full-time roles from February 2027.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/name-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/name-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
+  <img src="assets/name-light.svg" width="100%" alt="Tanzamul Azad. Full-stack developer, AI and security researcher. Open to full-time roles from February 2027.">
 </picture>
-</a>
 
 <p align="center">
   <a href="https://tanzamul.dev"><b>Portfolio</b></a> &nbsp;·&nbsp;
