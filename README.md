@@ -33,7 +33,7 @@ Papers are in progress, and I'll link them here once they are published. Until t
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/awards-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/awards-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.svg">
-  <img src="assets/awards-light.svg" width="100%" alt="Champion, UIU CSE Project Show, Summer 2025. Locally selected, NASA Space Apps 2026. Selected for the Dhaka hub, Harvard HSIL Hackathon 2026. 3rd runner-up, UIU CSE Project Show, Fall 2025. 4th runner-up, UIU CSE Project Show, 2024. 100% scholarship, UIU, Fall 2026.">
+  <img src="assets/awards-light.svg" width="100%" alt="Champion, UIU CSE Project Show, Summer 2025. 3rd runner-up, UIU CSE Project Show, Fall 2025. 4th runner-up, UIU CSE Project Show, 2024. 100% scholarship, UIU, Fall 2026. Locally selected, NASA Space Apps 2026. Selected for the Dhaka hub, Harvard HSIL Hackathon 2026.">
 </picture>
 
 ### Projects
