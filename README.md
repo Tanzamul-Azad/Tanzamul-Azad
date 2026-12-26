@@ -1,15 +1,24 @@
+<a href="https://tanzamul.dev">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
   <img src="assets/banner.svg" width="100%" alt="Tanzamul Azad, full-stack developer and AI security researcher, over a night skyline drawn from a year of GitHub activity.">
 </picture>
+</a>
+
+<p>
+<a href="https://tanzamul.dev"><img src="assets/links/portfolio.svg" height="36" alt="See my portfolio at tanzamul.dev"></a>
+<a href="https://www.linkedin.com/in/tanzamul-azad-tonmoy/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+<a href="https://www.facebook.com/tanjamul.tonmoy69"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/facebook-dark.svg"><img src="assets/links/facebook-light.svg" height="36" alt="Facebook"></picture></a>
+<a href="https://tanzamul.dev/Md.%20Tanzamul%20Azad%20-%20CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/resume-dark.svg"><img src="assets/links/resume-light.svg" height="36" alt="Resume"></picture></a>
+<a href="https://tanzamul.dev/blog/all"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/blog-dark.svg"><img src="assets/links/blog-light.svg" height="36" alt="Blog"></picture></a>
+<a href="mailto:i.m.tanjamul@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg"><img src="assets/links/email-light.svg" height="36" alt="Email"></picture></a>
+</p>
 
 I'm a full-stack developer and AI security researcher in Dhaka. Most of what I build starts with something that annoyed me: a sold-out film, a room with a hidden advance, AI tools that don't talk to each other.
 
 - **Studying:** Computer Science and Engineering at United International University, final year, majoring in Data Science
 - **Building:** [RentHome](https://github.com/Tanzamul-Azad/RentHome) and [Dawat](https://github.com/Tanzamul-Azad/Dawat)
 - **Looking for:** a full-time software or AI role from February 2027
-
-[Website](https://tanzamul.dev) · [Resume](https://tanzamul.dev/Md.%20Tanzamul%20Azad%20-%20CV.pdf) · [LinkedIn](https://www.linkedin.com/in/tanzamul-azad-tonmoy/) · [Blog](https://tanzamul.dev/blog/all) · [Email](mailto:i.m.tanjamul@gmail.com)
 
 ### Research
 
