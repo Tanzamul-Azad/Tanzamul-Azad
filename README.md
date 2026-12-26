@@ -19,7 +19,7 @@
 I'm a full-stack developer and AI security researcher in Dhaka. Most of what I build starts with something that annoyed me: a sold-out film, a room with a hidden advance, AI tools that don't talk to each other.
 
 - **Studying:** Computer Science and Engineering at United International University, final year, majoring in Data Science
-- **Building:** [RentHome](https://github.com/Tanzamul-Azad/RentHome) and [Dawat](https://github.com/Tanzamul-Azad/Dawat)
+- **Building:** [FindSpace](https://github.com/Tanzamul-Azad/FindSpace) and [Dawat](https://github.com/Tanzamul-Azad/Dawat)
 - **Looking for:** a full-time software or AI role from February 2027
 
 ### Research
@@ -59,8 +59,8 @@ Papers are in progress, and I'll link them here once they are published. Until t
 <td><b><a href="https://github.com/Tanzamul-Azad/OrchestratorCLI">Orchestrator</a></b><br>Runs Claude Code, Codex and Antigravity as one team on Windows. You check every change before it stays.<br><a href="https://github.com/Tanzamul-Azad/OrchestratorCLI">Code</a> · <a href="https://getorchestrator.tech/">Website</a></td>
 </tr>
 <tr>
-<td width="130"><a href="https://github.com/Tanzamul-Azad/RentHome"><img src="assets/projects/renthome.webp" width="130" alt="RentHome preview"></a></td>
-<td><b><a href="https://github.com/Tanzamul-Azad/RentHome">RentHome</a></b><br>Verified, vacant seats, rooms and mess in Dhaka, with the full monthly cost up front.<br><a href="https://github.com/Tanzamul-Azad/RentHome">Code</a></td>
+<td width="130"><a href="https://github.com/Tanzamul-Azad/FindSpace"><img src="assets/projects/findspace.webp" width="130" alt="FindSpace preview"></a></td>
+<td><b><a href="https://github.com/Tanzamul-Azad/FindSpace">FindSpace</a></b><br>Verified, vacant seats, rooms, mess and flats in Dhaka, with the full monthly cost up front.<br><a href="https://github.com/Tanzamul-Azad/FindSpace">Code</a></td>
 </tr>
 <tr>
 <td width="130"><a href="https://showbell.pages.dev/"><img src="assets/projects/showbell.webp" width="130" alt="ShowBell preview"></a></td>
