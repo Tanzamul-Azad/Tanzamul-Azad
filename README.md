@@ -1,9 +1,11 @@
+<p>
 <a href="https://tanzamul.dev">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
   <img src="assets/banner.svg" width="100%" alt="Tanzamul Azad, full-stack developer and AI security researcher, over a night skyline drawn from a year of GitHub activity.">
 </picture>
 </a>
+</p>
 
 <p>
 <a href="https://tanzamul.dev"><img src="assets/links/portfolio.svg" height="36" alt="See my portfolio at tanzamul.dev"></a>
@@ -22,12 +24,14 @@ I'm a full-stack developer and AI security researcher in Dhaka. Most of what I b
 
 ### Research
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/research-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/research-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg">
   <img src="assets/research-light.svg" width="100%" alt="Three areas. AI agent security: checking what an agent does before trusting it. Reliable reasoning: when a language model sounds right but is not. Machine learning for IoT: learning on small, connected devices.">
 </picture>
+</p>
 
 Papers are in progress, and I'll link them here once they are published. Until then, I write about what I'm reading:
 
@@ -38,12 +42,14 @@ Papers are in progress, and I'll link them here once they are published. Until t
 
 ### Awards
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/awards-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/awards-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.svg">
   <img src="assets/awards-light.svg" width="100%" alt="UIU CSE Project Show awards. Champion, Summer 2025, for Complete Legal Aid. 3rd runner-up, Fall 2025, for Complete Legal Aid. 4th runner-up, 2024, for Care Companion.">
 </picture>
+</p>
 
 ### Projects
 
@@ -82,11 +88,13 @@ Also here: [UniShare](https://github.com/Tanzamul-Azad/UniShare), [SkillEx](http
 
 ### Tools I work with
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/tools-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
   <img src="assets/tools-light.svg" width="100%" alt="Languages: TypeScript, Python, JavaScript, Java, PHP, C and C++. Frontend: React, Next.js, Tailwind, Vite, TanStack, Electron. Backend: FastAPI, Django, Flask, Node.js, Express, Spring Boot, Socket.IO, Celery. Data: PostgreSQL, MySQL, Redis, SQLite, Firebase, ChromaDB. AI and ML: PyTorch, TensorFlow, scikit-learn, OpenCV, spaCy, pandas, NumPy, Gemini. Tools: Docker, Git, GitHub, Postman, Notion, Google Cloud. Hardware and design: Figma, Photoshop, Illustrator, Raspberry Pi, Arduino.">
 </picture>
+</p>
 
 <sub>The skyline at the top is my last year on GitHub. Each building is a week, and each lit window is a day I was active. Drawn on 25 December 2026.</sub>
