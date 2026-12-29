@@ -9,7 +9,7 @@
 
 <p>
 <a href="https://tanzamul.dev"><img src="assets/links/portfolio.svg" height="36" alt="See my portfolio at tanzamul.dev"></a>
-<a href="https://www.linkedin.com/in/tanzamul-azad-tonmoy/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+<a href="https://www.linkedin.com/in/tanzamul-azad007/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
 <a href="https://www.facebook.com/tanjamul.tonmoy69"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/facebook-dark.svg"><img src="assets/links/facebook-light.svg" height="36" alt="Facebook"></picture></a>
 <a href="https://tanzamul.dev/Md.%20Tanzamul%20Azad%20-%20CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/resume-dark.svg"><img src="assets/links/resume-light.svg" height="36" alt="Resume"></picture></a>
 <a href="https://tanzamul.dev/blog/all"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/blog-dark.svg"><img src="assets/links/blog-light.svg" height="36" alt="Blog"></picture></a>
